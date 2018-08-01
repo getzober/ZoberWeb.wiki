@@ -13,9 +13,12 @@ npm install
 figaro install
 
 add to application.yml -
+
 '''
 development:
-    google_maps_api_key: << whatever the key is >>
+
+    google_map_api_key: << whatever the key is >>
+
 '''
 
 rails s
