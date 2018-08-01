@@ -15,6 +15,7 @@ figaro install
 add to application.yml -
 
 '''
+
 development:
 
     google_map_api_key: << whatever the key is >>
